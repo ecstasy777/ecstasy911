@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECSTASY</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 3em;
+        margin-top: 50px;
+    }
+    p {
+        font-size: 1.2em;
+        margin: 20px 0;
+        white-space: pre-line; /* сохраняем переносы строк */
+    }
+    a {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #ff0000;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<h1>Tap to continue</h1>
+<h2>ećstasy</h2>
+
+<p id="scanText"></p>
+
+<!-- Ссылка на Telegram -->
+<a href="https://t.me/ecstasy_2gm">@ecstasy_2gm</a>
+
+<script>
+const scanText = document.getElementById("scanText");
+const steps = [
+    "Начинаю сбор информации исходя из метаданных твоего телефона",
+    "Загрузка 5%",
+    "Загрузка 10%",
+    "Загрузка 15%",
+    "Загрузка 20%",
+    "Загрузка 25%",
+    "Загрузка 30%",
+    "Загрузка 35%",
+    "Загрузка 40%",
+    "Загрузка 45%",
+    "Загрузка 50%",
+    "Загрузка 55%",
+    "Загрузка 60%",
+    "Загрузка 65%",
+    "Загрузка 70%",
+    "Загрузка 75%",
+    "Загрузка 80%",
+    "Загрузка 85%",
+    "Загрузка 90%",
+    "Загрузка 95%",
+    "Загрузка 100%",
+    "Иди нахуй, я не доксер."
+];
+
+let i = 0;
+
+function showStep() {
+    if(i < steps.length) {
+        scanText.textContent = steps[i];
+        i++;
+        setTimeout(showStep, 500); // 500ms между шагами = замедление
+    }
+}
+
+showStep();
+</script>
+
+</body>
+</html>
